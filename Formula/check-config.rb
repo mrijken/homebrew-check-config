@@ -1,11 +1,9 @@
-# Documentation: https://docs.brew.sh/Formula-Cookbook
-#                https://rubydoc.brew.sh/Formula
 class CheckConfig < Formula
-  desc "check-config is a fast, lightweight, declarative configuration management tool that ensures your configuration files contain exactly what they should. Instead of managing entire config files, you declare specific parts that must be present - making configurations shareable, maintainable, and verifiable."
+  desc "Declarative tool that verifies/sets your configuration files"
   homepage "https://github.com/mrijken/check-config"
   url "https://github.com/mrijken/check-config/archive/refs/tags/v0.9.14.tar.gz"
-  sha256 "962e883707f3aba7dfe6e5cbcab7cdf936df66554a9b6f4489126cb30274ed1b"
   version "0.9.14"
+  sha256 "962e883707f3aba7dfe6e5cbcab7cdf936df66554a9b6f4489126cb30274ed1b"
   license "MIT"
 
   # Optional: allow users to install the latest commit with `brew install --HEAD`
